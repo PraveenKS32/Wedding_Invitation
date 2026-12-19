@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: browser tab title -->
+  <title>Ananya & Rohit – Wedding Invitation</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.className = "js";</script>
+</head>
+<body class="locked">
+
+  <!-- ================= 0. CURTAIN: tap to open ================= -->
+  <div id="curtain" role="button" tabindex="0" aria-label="Tap the curtain to open the invitation">
+    <div class="stage">
+      <div class="drape"></div><div class="drape"></div>
+      <div class="tap">Tap the curtain to open</div>
+    </div>
+  </div>
+
+  <!-- music: put a file called music.mp3 in this folder (or change the name below) -->
+  <audio id="bgm" src="music.mp3" loop preload="none"></audio>
+  <button id="music" class="off" aria-label="Play or pause music">♪</button>
+
+  <main class="page">
+
+    <!-- ================= 1. HERO ================= -->
+    <section class="hero">
+      <p class="shloka">॥ श्री गणेशाय नमः ॥</p>   <!-- EDIT or delete -->
+      <h1 class="names">Shridhar</h1>               <!-- EDIT: bride -->
+      <div class="amp">&amp;</div>
+      <h1 class="names">Priyanka</h1>                <!-- EDIT: groom -->
+      <div class="divider">◆</div>
+      <p class="date">30 DECEMBER 2026</p>         <!-- EDIT: date -->
+      <p class="small">Shri Banashankari Devi Temple, Chimmad </p>  <!-- EDIT: place -->
+      <div class="scroll">SCROLL</div>
+    </section>
+
+    <!-- ================= 2. BLESSINGS + FAMILIES ================= -->
+    <section class="family reveal">
+      <p class="eyebrow">With the divine blessings of</p>
+      <!-- EDIT: grandparents / elders -->
+      <p>Smt. Bandavva S Holagi</p>
+      <div class="divider">◆</div>
+      <!-- EDIT: bride's parents (the hosts) -->
+      <p><strong>Late Shri. Shankar Holagi<br>&amp; Smt. Bandavva S Holagi</strong></p>
+      <p class="small">request the honour of your presence<br>at the wedding of their Son</p>
+      <p class="script">Shridhar</p>
+      <p class="small">with</p>
+      <p class="script">Priyanka</p>
+      <p class="small">Daughter of</p>
+      <!-- EDIT: groom's parents -->
+      <p><strong>Shri. Shivanand Sabannavar &amp; Smt. Annapurna Sabannavar</strong></p>
+    </section>
+
+    <!-- ================= 3. OUR STORY ================= -->
+    <section class="reveal">
+      <p class="eyebrow">Our story</p>
+      <h2 class="script">Written in the stars</h2>
+      <!-- EDIT: add couple.jpg in this folder. If the file is missing, a coloured arch shows instead. -->
+      <div class="arch"><img src="images/image4.jpeg" alt="Ananya and Rohit" onerror="this.remove()"></div>
+      <!-- EDIT: your story -->
+      <p style="margin-top:22px">Our families met, and our hearts soon followed.</p>
+      <p class="small">With the blessings of our elders, we now begin our forever.</p>
+    </section>
+
+    <!-- ================= 4. COUNTDOWN ================= -->
+    <section class="reveal">
+      <p class="eyebrow">The big day</p>
+      <h2 class="script">Counting the days</h2>
+      <div class="torana">
+        <div class="lantern"><strong id="d">0</strong><span>Days</span></div>
+        <div class="lantern"><strong id="h">0</strong><span>Hours</span></div>
+        <div class="lantern"><strong id="m">0</strong><span>Mins</span></div>
+        <div class="lantern"><strong id="s">0</strong><span>Secs</span></div>
+      </div>
+      <p class="small" style="margin-top:34px">until the pheras under the mandap</p>
+    </section>
+
+    <!-- ================= 2. PHOTO GALLERY ================= -->
+  <section>
+    <p class="kicker">A glimpse of us</p>
+    <h2 class="script">Our memories before we create more memories</h2>
+
+    <div class="rail">
+      <!-- EDIT: put your photos in the same folder as this file (e.g. photo1.jpg) and set src.
+           Copy/paste a whole <figure> block to add more photos. -->
+      <figure class="photo"><img src="images/image1.jpeg" alt="Photo 1" onerror="this.remove()"><figcaption>Our first Meet</figcaption></figure>
+      <figure class="photo"><img src="images/image2.jpeg" alt="Photo 2" onerror="this.remove()"><figcaption>Engagement day</figcaption></figure>
+      <figure class="photo"><img src="images/image3.jpeg" alt="Photo 3" onerror="this.remove()"><figcaption>Pre-wedding shoot</figcaption></figure>
+      <figure class="photo"><img src="images/image6.jpeg" alt="Photo 4" onerror="this.remove()"><figcaption>Just us</figcaption></figure>
+      <figure class="photo"><img src="images/image5.jpeg" alt="Photo 5" onerror="this.remove()"><figcaption>Let's >></figcaption></figure>
+    </div>
+    <p class="hint">Swipe to explore</p>
+  </section>
+
+    <!-- ================= 6. VENUE ================= -->
+    <section class="venue reveal">
+      
+      <h2 class="script">Join us at</h2>
+      <!-- EDIT: add venue.jpg in this folder -->
+      <div class="square-img"><img src="images/card.png" alt="Venue" onerror="this.remove()">
+      <p> </p>
+      </div>
+      <p> </p>
+      <p class="eyebrow">The venue</p>
+      <h3>Kalyana Mantapa</h3>                          <!-- EDIT: venue name -->
+      <p class="small">Shri Banashankari Devi Temple, Chimmad Tq||Rabakavi-Banahatti Dist||Bagalkot</p>   <!-- EDIT: address -->
+      <a class="pill" target="_blank" rel="noopener"
+         href="https://www.google.com/maps/place/Banashankari+Temple/@16.4250385,75.1101271,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc737013ae1b491:0x6304707146e0b327!8m2!3d16.4250334!4d75.112702!16s%2Fg%2F11c2k3j67l?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D">Open in maps</a>
+    </section>
+
+
+    <!-- ================= 7. CLOSING ================= -->
+    <section class="closing reveal">
+      <p class="eyebrow">Awaiting your gracious presence</p>
+      <h1 class="names">Shridhar</h1><div class="amp">&amp;</div><h1 class="names">Priyanka</h1>
+      <p class="small" style="margin-top:20px">With love and warm regards,</p>
+      <p><strong>The Holagi &amp; Sabannavar families</strong></p>   <!-- EDIT -->
+      <div class="made">Made with love</div>
+      <br>
+      <div>To Create Your's <br> Just dial: +918951703299</div>
+    </section>
+  </main>
+
+  <script>
+    // ====== EDIT THESE ======
+    const WEDDING_DATE = "2026-12-30T11:00:00+05:30"; // countdown target (year-month-day T hour:minute, India time)
+    const WHATSAPP_NUMBER = "919999999999";            // blessings arrive here: country code + number, no "+" or spaces
+    const COUPLE = "Ananya & Rohit";
+    // ========================
+
+    const $ = id => document.getElementById(id);
+
+    // Curtain
+    const curtain = $("curtain"), bgm = $("bgm"), music = $("music");
+    function openCurtain() {
+      if (curtain.classList.contains("open")) return;
+      curtain.classList.add("open");
+      document.body.classList.remove("locked");
+      window.scrollTo(0, 0);
+      setTimeout(() => curtain.style.display = "none", 1600);
+      bgm.play().then(() => music.classList.remove("off")).catch(() => {});   // plays only if music.mp3 exists
+    }
+    curtain.addEventListener("click", openCurtain);
+    curtain.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openCurtain(); } });
+    music.addEventListener("click", () => {
+      if (bgm.paused) bgm.play().then(() => music.classList.remove("off")).catch(() => {});
+      else { bgm.pause(); music.classList.add("off"); }
+    });
+
+    // Countdown
+    function tick() {
+      const s = Math.max(0, Math.floor((new Date(WEDDING_DATE) - Date.now()) / 1000));
+      $("d").textContent = Math.floor(s / 86400);
+      $("h").textContent = String(Math.floor(s % 86400 / 3600)).padStart(2, "0");
+      $("m").textContent = String(Math.floor(s % 3600 / 60)).padStart(2, "0");
+      $("s").textContent = String(s % 60).padStart(2, "0");
+    }
+    tick(); setInterval(tick, 1000);
+
+    // Fade-in on scroll
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .15 });
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+    // Falling petals (change 14 for more or fewer)
+    for (let i = 0; i < 14; i++) {
+      const p = document.createElement("span");
+      p.className = "petal";
+      p.style.left = Math.random() * 100 + "vw";
+      p.style.animationDuration = 9 + Math.random() * 9 + "s";
+      p.style.animationDelay = -Math.random() * 12 + "s";
+      document.body.appendChild(p);
+    }
+
+    // Blessings -> WhatsApp
+  </script>
+  
+</body>
+</html>
